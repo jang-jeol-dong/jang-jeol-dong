@@ -3,7 +3,7 @@ from urllib.parse import quote
 import os, zipfile, threading
 import tkinter as tk
 import ctypes
-need = [["mini.zip", True, 1], ["音乐.zip", True, 37], ["Camera.zip", False, 71], ["装电脑.zip", True, 113], ["PhotoShop.zip", True, 148]]
+need = [["mini.zip", True, 1], ["音乐.zip", True, 27], ["Camera.zip", False, 71], ["装电脑.zip", True, 113], ["PhotoShop.zip", True, 148]]
 finished = 0
 def get(url):
     while True:
